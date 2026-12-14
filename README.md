@@ -47,8 +47,8 @@ Business Intelligence
 I'm currently working on developing my portfolio of projects. New projects and practical applications will be showcased here as I build them.
 
 📫 Connect With Me
-Email: simoalaoui20177@gmail.com
-GitHub: @meds1996
+Email: simoalaoui20177@gmail.com .
+GitHub: @meds1996 .
 
 ⭐ Thanks for visiting my profile!
 
